@@ -15,7 +15,7 @@ da própria foto CC0 de Green Bay.
 | baltimore.webp | [M&T Bank Stadium DoD.jpg](https://commons.wikimedia.org/wiki/File:M%26T_Bank_Stadium_DoD.jpg) | United States Department of Defense Cherie Cullen | Public domain |
 | buffalo.webp | [Bills Stadium May26.jpg](https://commons.wikimedia.org/wiki/File:Bills_Stadium_May26.jpg) | Dekema | CC0 |
 | charlotte.webp | [Bank of america stadium 2023.jpg](https://commons.wikimedia.org/wiki/File:Bank_of_america_stadium_2023.jpg) | Carlos.dkfi | CC0 |
-| chicago.webp | [Soldier Field Chicago aerial view.jpg](https://commons.wikimedia.org/wiki/File:Soldier_Field_Chicago_aerial_view.jpg) | Dale Fisher, U.S. Army Corps of Engineers | Public domain |
+| chicago.webp | [SoldierField.jpg](https://commons.wikimedia.org/wiki/File:SoldierField.jpg) | Ferncarlos2025 | CC0 |
 | cincinnati.webp | [Cincinnati-paul-brown-stadium2.jpg](https://commons.wikimedia.org/wiki/File:Cincinnati-paul-brown-stadium2.jpg) | — | Public domain |
 | cleveland.webp | [FirstEnergy Stadium, Cleveland, OH (27420324777).jpg](https://commons.wikimedia.org/wiki/File:FirstEnergy_Stadium,_Cleveland,_OH_(27420324777).jpg) | Warren LeMay from Cincinnati, OH, United States | CC0 |
 | dallas.webp | [Cowboysstadium js crop.jpg](https://commons.wikimedia.org/wiki/File:Cowboysstadium_js_crop.jpg) | Dopefish; cropped by Beyond My Ken (talk) 02:58, 6 December 2009 (UTC) | Public domain |
