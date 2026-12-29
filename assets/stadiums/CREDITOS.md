@@ -4,8 +4,10 @@ Todas as 30 ilustrações foram desenhadas (tools/stadiums/toon.py: cartoon nít
 partir de fotos do Wikimedia Commons em **domínio público ou CC0**: nenhuma exige licença nem crédito. A lista
 fica aqui só como registro de origem. Nomes e logos de marcas (patrocinadores, nomes nos telhados e fachadas,
 painéis de propaganda, escritas no gramado e marcas de times) foram apagados antes do desenho, com a
-superfície reconstruída — letras retiradas, banners retirados (a parede volta a aparecer), telões e placares
-desligados — sem tarjas: tools/stadiums/batch.py.
+superfície reconstruída, sem tarjas nem blocos chapados. 20 estádios foram refeitos na v266 com
+tools/stadiums/clean2.py + spec.py (a textura em volta é continuada pelo modelo LaMa, licença Apache 2.0);
+os outros 10 vêm de tools/stadiums/batch.py. A imagem dos telões acesos (tools/stadiums/telao.jpg) é um recorte
+da própria foto CC0 de Green Bay.
 
 | Arquivo | Foto original | Autor | Situação |
 |---|---|---|---|
